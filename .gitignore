@@ -1,0 +1,11 @@
+
+backend/.env
+backend/*.env
+**/.env
+
+# Node
+backend/node_modules/
+node_modules/
+
+# Android
+frontend/.gradle/
